@@ -3,6 +3,7 @@
   "main": "src/worker.js",
   "compatibility_date": "2025-06-01",
   "preview_urls": true,
+  "previews": {},
   "assets": {
     "directory": "./dist"
   }
