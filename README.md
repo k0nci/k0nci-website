@@ -14,7 +14,7 @@ A personal portfolio website built with Astro, TypeScript, and Tailwind CSS. Fea
 
 ### Prerequisites
 
-- Node.js 22+
+- Node.js 26+
 - npm
 
 ### Installation
