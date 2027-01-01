@@ -27,12 +27,10 @@ const mountains = [
 ---
 
 <div class={`${className} absolute bottom-0 left-0 h-1/2 w-full`}>
-  {
-    mountains.map((mountain) => (
-      <div
-        class={`absolute bottom-0 left-0 h-full w-full ${mountain.gradient}`}
-        style={{ clipPath: mountain.clipPath }}
-      />
-    ))
-  }
+  {mountains.map((mountain) => (
+    <div
+      class={`absolute bottom-0 left-0 h-full w-full ${mountain.gradient}`}
+      style={{ clipPath: mountain.clipPath }}
+    />
+  ))}
 </div>
